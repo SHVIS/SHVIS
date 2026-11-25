@@ -1,6 +1,7 @@
-## Hello! 👋 I'm BALKISHAN. <hr>
- ### 💫 About Me [![LinkedIn](https://www.readmecodegen.com/api/social-icon?name=linkedin&size=40&logoColor=white)](https://linkedin.com/in/balkishan-vishwakarma-583b28264) 
- ### A Passionate Developer from M.P India 
+
+ ## 💫 About Me [![LinkedIn](https://www.readmecodegen.com/api/social-icon?name=linkedin&size=20&bg=%23ffffff)](https://linkedin.com/in/balkishan-vishwakarma-583b28264) 
+  ## Hello! 👋 I'm BALKISHAN. 
+  ### A Passionate Developer from M.P India 
                                                                   
  I'm a Software Developer From M.P, who loves both Backend & Frontend Development, with the hands-on experience across a wide range of technologies—from Linux system administration to full-stack web development. I get a real kick out of solving problems and exploring new frameworks, database systems, and even mobile app development with Android.<br>
 ### Here’s what I’ve been working with :-<br>
