@@ -1,7 +1,7 @@
 
  ## 💫 About Me [<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="26" height="26" alt="linkedin logo"  />](https://linkedin.com/in/balkishan-vishwakarma-583b28264) 
   ## Hello! 👋 I'm BALKISHAN. 
-  ### A Passionate Developer from M.P India 
+  ### A Passionate Developer from M.P India <hr>
                                                                   
  I'm a Software Developer From M.P, who loves both Backend & Frontend Development, with the hands-on experience across a wide range of technologies—from Linux system administration to full-stack web development. I get a real kick out of solving problems and exploring new frameworks, database systems, and even mobile app development with Android.<br>
 ### Here’s what I’ve been working with :-<br>
