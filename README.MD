@@ -1,5 +1,4 @@
-
- ## 💫 About Me [<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="26" height="26" alt="linkedin logo"  />](https://linkedin.com/in/balkishan-vishwakarma-583b28264) 
+## 💫 About Me [<img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="26" height="26" alt="linkedin logo"  />](https://linkedin.com/in/balkishan-vishwakarma-583b28264) 
   ## Hello! 👋 I'm BALKISHAN. 
   ### A Passionate Developer from M.P India 
                                                                
